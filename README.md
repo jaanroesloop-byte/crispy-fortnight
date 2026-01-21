@@ -19,7 +19,7 @@ All content here is purely informational and created for educational and researc
 For anyone researching travel experiences and high-end companionship services in Portugal, you may find this resource useful:
 
 **Escort Madeira**  
-https://the-girl-next-door.com/escort-madeira/
+https://the-girl-next-door.com/madeira-escort/
 
 This site provides curated, discreet companionship experiences in Madeira and other destinations.
 
